@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>準備編：なぜRで自動化するのか｜Sナビ活用ガイド｜外川研究室</title>
 <meta name="description" content="HONDAセーフティナビのデータをRで解析するための準備。データログの構造、データのコピー方法、R Studioプロジェクトの作成。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -111,13 +112,13 @@
 
   <h2>R Studioでプロジェクトを作る</h2>
   <p>
-    R Studioで解析するにあたり、一番参考になるのは<a href="https://twitter.com/MITTI12101">@MITTI</a>さんが公開している
-    <a href="https://note.com/mitti1210/m/m8e2f02aada35">note</a>です。
+    R Studioで解析するにあたり、一番参考になるのは<a href="https://twitter.com/MITTI12101" rel="noopener noreferrer">@MITTI</a>さんが公開している
+    <a href="https://note.com/mitti1210/m/m8e2f02aada35" rel="noopener noreferrer">note</a>です。
     @MITTIさんは、おそらくリハ職種の中では右に出る者はいない最強のR使いだと筆者は思っています。
   </p>
   <p>
     RとR Studioのインストールが完了したら、いよいよ解析に向けてプロジェクトを作りましょう。
-    これも@MITTIさんのnote「<a href="https://note.com/mitti1210/n/nc4166e4d1cf1?magazine_key=m8e2f02aada35">【1-7】Rstudioのプロジェクトについて解説します</a>」を参考にすると手っ取り早いです。
+    これも@MITTIさんのnote「<a href="https://note.com/mitti1210/n/nc4166e4d1cf1?magazine_key=m8e2f02aada35" rel="noopener noreferrer">【1-7】Rstudioのプロジェクトについて解説します</a>」を参考にすると手っ取り早いです。
   </p>
   <p>
     プロジェクトが完成したら、「***.Rproj」（***はプロジェクト名）と同じ階層に、

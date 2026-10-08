@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>読み込み編：各課題のRコード｜Sナビ活用ガイド｜外川研究室</title>
 <meta name="description" content="HONDAセーフティナビの各課題データ（運転操作課題・反応検査・総合学習体験・危険予測体験）をRで一括読み込みするコード集。ダウンロード可能な.Rファイル付き。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -251,7 +252,7 @@ shift
 goto loop
 :end</code></pre>
   </div>
-  <p>参考HP：<a href="https://www.himadara.info/entry/expand_all">複数のzipファイルを一括で展開する方法</a></p>
+  <p>参考HP：<a href="https://www.himadara.info/entry/expand_all" rel="noopener noreferrer">複数のzipファイルを一括で展開する方法</a></p>
   <p>すべて展開されればRの出番です。</p>
   <div class="codeblock" data-lang="r">
     <div class="codeblock-head"><span><span class="lang">R</span>read_hazard.R</span><span><a href="r/read_hazard.R" download>DOWNLOAD</a>　<button class="btn-copy" type="button">COPY</button></span></div>

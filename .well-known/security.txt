@@ -1,0 +1,4 @@
+Contact: https://sotokawa-lab.github.io/#contact
+Expires: 2027-10-08T00:00:00.000Z
+Preferred-Languages: ja, en
+Canonical: https://sotokawa-lab.github.io/.well-known/security.txt

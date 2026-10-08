@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>結合編：神経心理検査データベースとのマッチング｜Sナビ活用ガイド｜外川研究室</title>
 <meta name="description" content="Sナビのデータと病院の神経心理検査データベースをIDでマッチング・結合するRコード。データクリーニングの注意点も解説。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -70,8 +71,8 @@ finaldata&lt;-left_join(dat,dat2,by=c("ID"))</code></pre>
 
   <h2>参考</h2>
   <ul>
-    <li><a href="https://r-graph-gallery.com/">The R Graph Gallery</a> — ggplot2によるグラフ化の事例集</li>
-    <li><a href="https://www.danieldsjoberg.com/gtsummary/">gtsummary package</a> — 記述統計表の自動作成</li>
+    <li><a href="https://r-graph-gallery.com/" rel="noopener noreferrer">The R Graph Gallery</a> — ggplot2によるグラフ化の事例集</li>
+    <li><a href="https://www.danieldsjoberg.com/gtsummary/" rel="noopener noreferrer">gtsummary package</a> — 記述統計表の自動作成</li>
   </ul>
 
   <p style="margin-top:44px;">
