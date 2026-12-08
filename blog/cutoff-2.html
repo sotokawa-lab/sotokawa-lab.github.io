@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>参考にしたカットオフ値は、自分で自分を裏づける｜外川研究室 Sotokawa Lab.</title>
+<meta name="description" content="文献のカットオフ値を参考に判断し、その判断を正解にして研究すると何が起きるか。動かせる図で確かめます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css?v=202612081720">
+<link rel="stylesheet" href="../css/blog.css?v=202612081720">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a925c10706942b486a56f85b7e37d30"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../index.html"><span data-i18n="ja">外川研究室<span class="brand-en"> — SOTOKAWA LAB.</span></span><span data-i18n="en" hidden>Sotokawa Lab.</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#news">News</a></li>
+      <li><a href="../index.html#research">Research</a></li>
+      <li><a href="../members.html">Members</a></li>
+      <li><a href="../publications.html">Publications</a></li>
+      <li><a href="index.html" class="active">Blog</a></li>
+      <li><a href="../snavi.html">S-Navi</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language">EN</button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head">
+  <span class="sec-label">運転可否のカットオフ値を考える 2/2</span>
+  <h1><span class="phrase">参考にした</span><span class="phrase">カットオフ値は、</span><br><span class="phrase">自分で自分を</span><span class="phrase">裏づける</span></h1>
+  <p class="lede">
+    文献のカットオフ値を参考にして判断し、その判断を正解にして研究する。
+    この流れは、何度繰り返しても真のカットオフ値になかなか届かないかもしれません。
+  </p>
+  <p class="byline">外川 佑 ・ 2026年12月8日</p>
+  <hr class="road">
+</header>
+
+<main class="section" style="padding-top:24px;">
+<article class="article post">
+
+  <h2><span class="phrase">参考にして、</span><span class="phrase">判断して、</span><span class="phrase">また報告する</span></h2>
+  <ol class="flow">
+    <li>文献の暫定的なカットオフ値を参考にする</li>
+    <li>その値を参考に、運転の可否を判断する</li>
+    <li>その判断を正解にして、最適なカットオフ値を研究する</li>
+    <li>報告された値を、次の施設が参考にする</li>
+  </ol>
+  <p class="flow-back">↺ 1にもどる</p>
+  <p>
+    調べたい検査の結果が、正解の中に入り込んでいる状態です。診断の研究では<strong>組み込みバイアス</strong>（incorporation bias）と呼ばれます。
+    ふつうは1つの研究の中の偏りとして語られますが、まず1つの研究の中で、次に研究が積み重なったときに、何が起こるかを見ます。
+  </p>
+
+  <h2><span class="phrase">1つの研究で</span><span class="phrase">起こること</span></h2>
+  <p>
+    ここからは<strong>架空の検査X</strong>を使います。単位は秒で、時間がかかる人ほど運転が不可になりやすいとします。
+    検査の結果を知らない評価者が実車評価で可否を決め、それを正解にすると、最適なカットオフ値は167秒になります。
+    この記事では、この167秒を<strong>真のカットオフ値</strong>と呼びます（下の図の直線）。
+    これに対して、それまでの複数のデータから求まり、各施設が参考にしている値を
+    <strong>暫定的なカットオフ値</strong>と呼びます（下の図の点線）。
+  </p>
+  <p>
+    ある病院が暫定値150秒を参考にして、判断の半分を「その値どおり」に決め、残りの半分は実車評価どおりだったとします。
+    この判断を正解にして最適な値を研究すると、<strong>150秒がそのまま出てきます</strong>。成績は次のようになります。
+  </p>
+  <table class="post-table">
+    <caption>150秒より遅ければ不可としたときの成績</caption>
+    <thead><tr><th scope="col">何を正解にして数えたか</th><th scope="col" class="num">感度</th><th scope="col" class="num">特異度</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">研究の中の判断（150秒を参考にしたもの）</th><td class="num" data-label="感度">0.94</td><td class="num" data-label="特異度">0.78</td></tr>
+      <tr><th scope="row">検査の結果を知らない実車評価</th><td class="num" data-label="感度">0.83</td><td class="num" data-label="特異度">0.63</td></tr>
+    </tbody>
+  </table>
+  <p>
+    研究の中で数えた成績は高いのに、独立した評価で確かめると下がります。
+    しかもこの条件では、105〜217秒のどの値を参考にしても、その値がそのまま「最適」として出てきます。
+    <strong>手元のデータは、参考にした値がずれていることを教えてくれません。</strong>
+  </p>
+  <p>
+    参考にした値がかけ離れたものでなければ（この計算では132〜269秒）、判断がその値に頼るほど、
+    感度と特異度を合わせた成績は高く出ます（片方だけが下がることはあります）。
+  </p>
+
+  <h2><span class="phrase">研究が積み重なると</span><span class="phrase">起こること</span></h2>
+  <p>
+    では、こうした研究が増えていくとどうなるでしょうか。研究が1本増えるたびに、それまでの研究をまとめて
+    <strong>暫定値を出し直します</strong>。点線がその暫定値です。
+    Aは、検査の結果を知らずに判定した研究を足していきます。Bは、同じ対象者を、直前の点線の値に一部沿って判定した研究を足していきます。
+    研究は1本150人で、偶然のばらつきも入れています。「研究を1本追加」を押すと点線が動きます。
+  </p>
+
+  <div class="fig fig-forest" id="forest-fig">
+    <h3>研究が1本増えるたびに、点線はどう動くか</h3>
+    <p class="fig-sub">架空の検査Xによるシミュレーションです。実在の研究ではありません。横線は各研究の95%の幅です。</p>
+
+    <div class="fig-controls">
+      <div class="fig-control">
+        <label for="forest-c0">最初の暫定値（研究1の報告） <output id="forest-c0-out" for="forest-c0">150秒</output></label>
+        <input type="range" id="forest-c0" min="120" max="240" step="1" value="150">
+      </div>
+      <div class="fig-control">
+        <label for="forest-w">Bが暫定値どおりに決める割合 <output id="forest-w-out" for="forest-w">50%</output></label>
+        <input type="range" id="forest-w" min="0" max="100" step="5" value="50">
+      </div>
+    </div>
+    <div class="fig-presets">
+      <button type="button" data-preset="150,50">150秒・50%</button>
+      <button type="button" data-preset="150,20">150秒・20%</button>
+      <button type="button" data-preset="150,80">150秒・80%</button>
+      <button type="button" data-preset="220,50">220秒・50%</button>
+    </div>
+    <div class="fig-presets fig-play">
+      <button type="button" id="forest-add">研究を1本追加</button>
+      <button type="button" id="forest-play">自動で進める</button>
+      <button type="button" id="forest-reset">1本目に戻す</button>
+      <button type="button" id="forest-redraw">別の研究で試す</button>
+      <span id="forest-count" class="fig-count">研究 1 / 15 本</span>
+    </div>
+
+    <div class="forest-cols">
+      <div>
+        <p class="fig-group">A　検査の結果を知らずに判定<br><span>いまの暫定値：<b id="forest-a-now">-</b></span></p>
+        <div class="forest-plot" id="forest-a"></div>
+        <div class="fig-axis" aria-hidden="true"><span style="left:0%">100</span><span style="left:25%">140</span><span style="left:50%">180</span><span style="left:75%">220</span><span style="left:100%">260秒</span></div>
+      </div>
+      <div>
+        <p class="fig-group">B　直前の暫定値を参考に判定<br><span>いまの暫定値：<b id="forest-b-now">-</b></span></p>
+        <div class="forest-plot" id="forest-b"></div>
+        <div class="fig-axis" aria-hidden="true"><span style="left:0%">100</span><span style="left:25%">140</span><span style="left:50%">180</span><span style="left:75%">220</span><span style="left:100%">260秒</span></div>
+      </div>
+    </div>
+    <div class="fig-legend">
+      <span><i class="k-ref"></i>真のカットオフ値（167秒）</span>
+      <span><i class="k-borline"></i>いまの暫定値</span>
+      <span><i class="k-trail"></i>その研究を足した時点の暫定値</span>
+      <span><i class="k-est"></i>各研究の値</span>
+    </div>
+    <p class="fig-summary" id="forest-summary" aria-live="polite">図を読み込んでいます。</p>
+    <p class="fig-foot">
+      暫定値は、それまでの研究の値の単純な平均です。実際の診断精度のメタアナリシスは、カットオフ値の平均ではなく、
+      感度と特異度の組をまとめるのが一般的です。この図は考え方を示すためのものです。
+    </p>
+    <noscript><p class="fig-foot">図を表示するにはJavaScriptが必要です。</p></noscript>
+  </div>
+
+  <p>
+    Aの点線は、左右に揺れながら直線に近づきます。Bの点線も揺れますが、出発した値の側に残りがちです。
+    研究の本数が増えて根拠が積み上がったように見えても、直線に近づいたとは限りません。
+  </p>
+  <p>
+    偶然のばらつきがあるので、Bの点線もまったく動かないわけではなく、少しずつ直線に寄ります。ただ、沿う割合が高いほど、その歩みは遅くなります。
+    この計算で150秒から始めて600回試すと、割合50%では研究を40本重ねても中央値は155秒でした（暫定値に頼らなければ169秒）。
+  </p>
+  <p>
+    「どの研究も似た値で、精度も高い」。系統的レビューやメタアナリシスで集めると、強い根拠のように見えるかもしれません。
+    しかしその一致は、独立した追試が同じ答えにたどり着いたことを意味しない可能性があります。
+  </p>
+
+  <h2>決め方を厳密に</h2>
+  <ul>
+    <li>判断する人には、調べたい検査の結果を伏せる</li>
+    <li>何を正解にするかを、データを見る前に決めて書く</li>
+    <li>伏せるのが難しければ、判断する人が結果を見たか、どれだけ重く扱ったかを記録して報告する</li>
+    <li>値を作った集団とは別の集団で、独立した基準を使って確かめる</li>
+    <li>研究を集める側は、判断が検査結果を伏せて行われたかを分けて読む</li>
+  </ul>
+  <p>
+    診断精度の研究の質を評価する道具 QUADAS-2 にも、「基準の判定は、調べる検査の結果を知らずに行われたか」を問う項目があります。
+  </p>
+
+  <h2>使い方も慎重に</h2>
+  <p>研究をしない臨床の作業療法士にも、関係する話です。</p>
+  <ul>
+    <li>使う前に、値の出どころを確かめる（対象、正解にしたもの、判定者が検査の結果を見たか）</li>
+    <li>値だけで決めない。ほかの情報と合わせて、見逃し（危ない人を通す）と止めすぎ（運転できる人を止める）の両方を考える</li>
+    <li>使った値と、判断の中でどれだけ重く扱ったかを記録する</li>
+  </ul>
+  <p>
+    使い方は、循環にも直接関わります。値どおりに決める割合が高いほど、自分の施設のデータは参考にした値をなぞります。
+    慎重に使うことは、目の前の人の判断のためであると同時に、将来の研究データを守ることでもあります。
+  </p>
+
+  <div class="keybox">
+    <p class="big">カットオフ値には、何を正解にしたか、誰が、何を見て決めたかを必ず添える。</p>
+    <p>カットオフ値を使うな、という話ではありません。決め方を厳密にするとともに、使い方も慎重に。</p>
+  </div>
+
+  <h2><span class="phrase">この計算で言えること、</span><span class="phrase">言えないこと</span></h2>
+  <p>
+    <strong>言えること</strong>：この計算では、判断が参考にした値に頼ると、研究の中の成績が、独立した評価で確かめるより高く出ることがあります。
+    参考にした値がずれていると、研究を重ねても、まとめた値が真のカットオフ値に寄るのは遅くなります。頼る割合が小さければ、影響も小さくなります。
+  </p>
+  <p><strong>言えないこと</strong></p>
+  <ul>
+    <li>実際の文献がどの程度こうなっているかは、示していません。</li>
+    <li>検査は1つだけです。実際の判断は、もっと多くの情報を使います。</li>
+    <li>1つの研究の表は、偶然のばらつきを入れていない計算です。研究を増やしていく図は、1研究150人のばらつきを入れた一例です。</li>
+    <li>検査の結果を知らない実車評価を、正しい正解と仮定しています。実際の実車評価にも誤りはあります。</li>
+    <li>ここで「真のカットオフ値」と呼んだ167秒は、この架空の例で決めた正解に対する値です。実際の値は、正解の定義、対象者、見逃しと止めすぎのどちらを重くみるかで変わります。</li>
+  </ul>
+  <details>
+    <summary>計算の中身</summary>
+    <ul>
+      <li>検査Xの値：対数正規分布（中央値150秒、対数の標準偏差0.45）</li>
+      <li>独立した評価で不可になる確率：ln（秒）のロジスティック関数（中点220秒、尺度0.30）</li>
+      <li>判定：割合 w は参考にした値より遅ければ不可、残り 1−w は独立した評価どおり</li>
+      <li>最適な値：Youden指数（感度＋特異度−1）が最大になる点</li>
+      <li>1つの研究の表：対象者が非常に多いとした場合の計算（割合 w は50%）</li>
+      <li>研究を増やしていく図：1研究150人を乱数で作り、95%の幅は対象者を400回引き直して求める。AとBは同じ対象者。暫定値はそれまでの研究の値の平均</li>
+    </ul>
+  </details>
+
+  <h2>文献と関連記事</h2>
+  <ol class="refs">
+    <li>Whiting PF, Rutjes AWS, Westwood ME, Mallett S, Deeks JJ, Reitsma JB, Leeflang MMG, Sterne JAC, Bossuyt PMM; QUADAS-2 Group. QUADAS-2: a revised tool for the quality assessment of diagnostic accuracy studies. <i>Ann Intern Med.</i> 2011;155(8):529-36. <a href="https://doi.org/10.7326/0003-4819-155-8-201110180-00009" rel="noopener noreferrer">doi: 10.7326/0003-4819-155-8-201110180-00009</a></li>
+    <li>外川 佑. <a href="prediction.html">脳卒中後の運転再開可否予測は可能なのか？</a> 2026年3月.</li>
+  </ol>
+
+  <div class="series-nav">
+    <a href="cutoff-1.html">← 第1回：そのカットオフ値は、何を当てる値ですか</a>
+    <a href="index.html">ブログ一覧</a>
+  </div>
+
+</article>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span>© Sotokawa Lab., Yamagata Prefectural University of Health Sciences</span>
+    <span><a href="../index.html">HOME</a> ・ <a href="index.html">BLOG</a></span>
+  </div>
+</footer>
+
+<script src="../js/main.js?v=202607281140"></script>
+<script src="../js/cutoff-forest.js?v=202612081720"></script>
+</body>
+</html>

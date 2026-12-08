@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>そのカットオフ値は、何を当てる値ですか｜外川研究室 Sotokawa Lab.</title>
+<meta name="description" content="運転可否のカットオフ値は、何を正解にして決めた値か。事故、実車評価、シミュレータ、神経心理検査、総合判断の違いから考えます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css?v=202612081720">
+<link rel="stylesheet" href="../css/blog.css?v=202612081720">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a925c10706942b486a56f85b7e37d30"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../index.html"><span data-i18n="ja">外川研究室<span class="brand-en"> — SOTOKAWA LAB.</span></span><span data-i18n="en" hidden>Sotokawa Lab.</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#news">News</a></li>
+      <li><a href="../index.html#research">Research</a></li>
+      <li><a href="../members.html">Members</a></li>
+      <li><a href="../publications.html">Publications</a></li>
+      <li><a href="index.html" class="active">Blog</a></li>
+      <li><a href="../snavi.html">S-Navi</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language">EN</button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head">
+  <span class="sec-label">運転可否のカットオフ値を考える 1/2</span>
+  <h1>そのカットオフ値は、<br>何を当てる値ですか</h1>
+  <p class="lede">
+    「この検査が○秒より遅ければ、運転は難しい」。便利な値ですが、使う前に確かめたいことがあります。
+    その値は、何を当てるために決められたのでしょうか。
+  </p>
+  <p class="byline">外川 佑 ・ 2026年12月8日</p>
+  <hr class="road">
+</header>
+
+<main class="section" style="padding-top:24px;">
+<article class="article post">
+
+  <h2>同じ検査でも、境目はこれだけ違う</h2>
+  <p>
+    検査の成績を「適」「不適」「どちらともいえない」の3つに分ける、系列三分法という方法があります。
+    この方法を使った3つの研究で、Trail Making Test Part B（TMT-B）を「不適」とする境目を並べると、次のようになります。
+  </p>
+  <table class="post-table">
+    <thead>
+      <tr><th scope="col">研究</th><th scope="col">対象</th><th scope="col">正解にしたもの</th><th scope="col" class="nw">「不適」の境目</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Gibbons ら 2017</th>
+        <td data-label="対象">運転評価を受けた83名（脳卒中39%など）</td>
+        <td data-label="正解にしたもの">路上評価を含む総合運転評価の結果</td>
+        <td data-label="「不適」の境目" class="num">178秒超</td>
+      </tr>
+      <tr>
+        <th scope="row">Yamin ら 2024</th>
+        <td data-label="対象">物忘れ外来の、認知障害のある105名</td>
+        <td data-label="正解にしたもの">専門医の臨床判断</td>
+        <td data-label="「不適」の境目" class="num">293秒超</td>
+      </tr>
+      <tr>
+        <th scope="row">Krasniuk・Crizzle 2024</th>
+        <td data-label="対象">医師から運転評価に紹介された142名</td>
+        <td data-label="正解にしたもの">作業療法士が検査と路上評価を合わせて下した総合判定</td>
+        <td data-label="「不適」の境目" class="num">476秒以上</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    ただし、この差を「正解の決め方が違うからだ」と決めつけることはできません。対象者も違います。
+    さらに、この方法の「不適」の境目は、<strong>「適」とされた人のうち最も成績が悪かった1人</strong>で決まるため、
+    1人の違いで大きく動きます。何が差を生んだのかは、この3つの研究からは分けられません。
+  </p>
+  <p>それでも、値だけを取り出して自分の現場に持ち込むのが危ういことは、よく分かります。</p>
+
+  <h2>「正解」にできるものは、いくつもある</h2>
+  <p>
+    カットオフ値は、何かを「正解」と決めて、それをよく言い当てる点を探して作ります。
+    運転の場合、正解の候補は一つではありません。
+  </p>
+  <table class="post-table">
+    <thead>
+      <tr><th scope="col">正解にするもの</th><th scope="col">分かること</th><th scope="col">弱いところ</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">事故の有無</th>
+        <td data-label="分かること">安全そのもの</td>
+        <td data-label="弱いところ">まれにしか起こらず、長い追跡が必要。どれだけ、いつ、どこを走ったかに大きく左右される</td>
+      </tr>
+      <tr>
+        <th scope="row">実車運転評価</th>
+        <td data-label="分かること">実際の運転ぶり</td>
+        <td data-label="弱いところ">評価者、コース、採点方法で結果が変わる</td>
+      </tr>
+      <tr>
+        <th scope="row">ドライビングシミュレータ</th>
+        <td data-label="分かること">同じ条件で安全に比べられる</td>
+        <td data-label="弱いところ">実車や事故との対応は、別に確かめる必要がある</td>
+      </tr>
+      <tr>
+        <th scope="row">神経心理検査</th>
+        <td data-label="分かること">認知機能の状態</td>
+        <td data-label="弱いところ">検査で検査を当てることになり、運転そのものは測っていない</td>
+      </tr>
+      <tr>
+        <th scope="row">総合判断</th>
+        <td data-label="分かること">現場で実際にどう決めているか</td>
+        <td data-label="弱いところ">中身と重みが施設や人で違う。当てたい検査の結果が判断に入りやすい</td>
+      </tr>
+      <tr>
+        <th scope="row">運転を再開したか</th>
+        <td data-label="分かること">生活の中での結果</td>
+        <td data-label="弱いところ">家族の意向、運転の必要性、ほかの交通手段でも決まる</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    どれか一つだけが正しい、というわけではありません。大事なのは、<strong>何を正解にしたかで、カットオフ値の意味が変わる</strong>ことです。
+    実車評価を正解にして作った値は「実車評価で不合格になりそうか」を当てる値であって、「事故を起こすか」を当てる値ではありません。
+  </p>
+
+  <h2>事故を正解にすればよいのか</h2>
+  <p>事故を正解にするのが、いちばん素直に思えます。しかし、大きな難しさが2つあります。</p>
+
+  <h3>事故は、どれだけ、どこで運転したかで変わる</h3>
+  <p>
+    毎日、雪道や夜道を長く走る人と、昼間に近所へ買い物に行くだけの人では、事故に出会う機会が違います。
+    走行距離、時間帯、道路の種類、天候や季節、交通量。こうした<strong>運転にさらされる量と環境（曝露）</strong>を、
+    すべて等しくそろえるのは、とても難しいことです。
+  </p>
+  <p>
+    走行距離あたりの事故率に直せば公平になる、とも言い切れません。年齢にかかわらず、走行距離の少ない人ほど
+    距離あたりの事故率が高くなりやすいことが報告されています（低走行距離バイアス。Langford ら, 2006）。
+  </p>
+  <p>
+    しかも、曝露は本人の能力や判断と切り離せません。自分の変化に気づいた人は、夜や高速道路を避けるかもしれません。
+    条件をそろえて比べれば「同じように走ったときの危険」に近づきますが、それは、工夫しながら運転している実際の暮らしの危険とは別のものです。
+  </p>
+  <p>
+    つまり、事故を当てるカットオフ値は、<strong>「その地域で、そういう使い方をする人の事故」</strong>を当てる値です。
+    事故を正解にした研究を読むときは、どれだけ、いつ、どこで運転した人たちなのかを確かめる必要があります。
+  </p>
+
+  <h3>止められた人の「その後」は見えない</h3>
+  <p>
+    運転は難しいと判断された人は、原則として運転をやめます。
+    その人がもし運転を続けていたら事故を起こしたのかは、確かめようがありません。
+  </p>
+  <p>
+    事故の有無を観察できるのは、運転を続けた人です。
+    つまり「止めた判断は正しかったのか」には、追跡しても原則として答えが返ってきません。
+  </p>
+
+  <h2>「総合的に判断した」の中身</h2>
+  <p>
+    多くの現場では、検査、実車やシミュレータでの様子、診察、生活の事情などを合わせて判断します。
+    臨床の判断としては自然なことです。注意が必要なのは、その判断を研究の「正解」にするときです。
+  </p>
+  <ul>
+    <li>検査の点数を重くみたのか</li>
+    <li>実車での様子を重くみたのか</li>
+    <li>本人や家族の状況、運転の必要性は、どれくらい影響したのか</li>
+  </ul>
+  <p>
+    重みの置き方が違えば、同じ人でも結論が変わりえます。論文に「多職種で総合的に判断した」とだけ書かれていると、
+    読者はその正解の中身を知ることができません。
+  </p>
+  <p>
+    重みは、調べられないものではありません。条件を変えた架空の事例をいくつも見てもらい、
+    どの情報が判断を動かしているかを分析する方法（判断分析）があります。
+  </p>
+
+  <h2>まず確かめたい3つのこと</h2>
+  <div class="keybox">
+    <ol>
+      <li><strong>何を</strong>正解にしたか</li>
+      <li><strong>誰が</strong>決めたか</li>
+      <li><strong>何を見て</strong>決めたか（当てようとしている検査の結果も見ていたか）</li>
+    </ol>
+  </div>
+  <p>
+    3つめは、次回の話につながります。ある病院が文献のカットオフ値を参考にして可否を判断し、
+    その判断を正解にして研究したら、何が起きるでしょうか。
+  </p>
+
+  <h2>文献</h2>
+  <ol class="refs">
+    <li>Gibbons C, Smith N, Middleton R, Clack J, Weaver B, Dubois S, Bédard M. Using serial trichotomization with common cognitive tests to screen for fitness to drive. <i>Am J Occup Ther.</i> 2017;71(2):7102260010. <a href="https://doi.org/10.5014/ajot.2017.019695" rel="noopener noreferrer">doi: 10.5014/ajot.2017.019695</a></li>
+    <li>Yamin S, Ranger V, Stinchcombe A, Knoefel F, Gagnon S, Bédard M. Using serial trichotomization with neuropsychological measures to inform clinical decisions on fitness-to-drive among older adults with cognitive impairment. <i>Occup Ther Health Care.</i> 2024;38:5-25. <a href="https://doi.org/10.1080/07380577.2020.1843750" rel="noopener noreferrer">doi: 10.1080/07380577.2020.1843750</a></li>
+    <li>Krasniuk S, Crizzle AM. Using serial trichotomization to determine fitness to drive in medically at-risk drivers. <i>Am J Occup Ther.</i> 2024;78(1):7801205020. <a href="https://doi.org/10.5014/ajot.2024.050134" rel="noopener noreferrer">doi: 10.5014/ajot.2024.050134</a></li>
+    <li>Langford J, Methorst R, Hakamies-Blomqvist L. Older drivers do not have a high crash risk--a replication of low mileage bias. <i>Accid Anal Prev.</i> 2006;38(3):574-578. <a href="https://doi.org/10.1016/j.aap.2005.12.002" rel="noopener noreferrer">doi: 10.1016/j.aap.2005.12.002</a></li>
+  </ol>
+
+  <div class="series-nav">
+    <a href="index.html">← ブログ一覧</a>
+    <a href="cutoff-2.html">第2回：参考にしたカットオフ値は、自分で自分を裏づける →</a>
+  </div>
+
+</article>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span>© Sotokawa Lab., Yamagata Prefectural University of Health Sciences</span>
+    <span><a href="../index.html">HOME</a> ・ <a href="index.html">BLOG</a></span>
+  </div>
+</footer>
+
+<script src="../js/main.js?v=202607281140"></script>
+</body>
+</html>
